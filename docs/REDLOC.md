@@ -22,10 +22,12 @@ heavily-distorted "calliope"/ragtime music. Although the file is named
 REDLOC, the [Unknown Voice](Unknown_Voice) spells out
 "R-E-D-L-O-C-K" (with a "K") near the start of the video.
 
-## Meaning of name
-Besides conceptually relating to ♐[LOCK](LOCK),
-♐[DELOCK](DELOCK) and ♐[RELOCK](RELOCK), it has
-been noted that REDLOC is "colder" spelled backwards.
+## Name
+Besides conceptually relating to ♐[LOCK](LOCK), ♐[DELOCK](DELOCK) and ♐[RELOCK](RELOCK), it has been noted that REDLOC is "colder" spelled backwards.
+
+From [Answers](ANSWERS):
+
+> REDLOC is just a shortened version of ♐RE-DELOCK
 
 ## Composite
 Instead of a conventional composite, this composite is a long exposure
